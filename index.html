@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Professional AI Humanizer, Grammar Checker and AI Detector">
+
+    <meta name="keywords"
+          content="AI Humanizer, Grammar Checker, AI Detector">
+
+    <meta name="author"
+          content="Altaf">
+
+    <title>Humanizer AI | Professional AI Humanizer</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Main CSS -->
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- Navigation -->
+<!-- ========================= -->
+
+<header class="navbar">
+
+    <div class="container">
+
+        <a href="#"
+           class="logo">
+
+            <div class="logo-icon">
+
+                ✨
+
+            </div>
+
+            <span>
+
+                Humanizer
+                <strong>AI</strong>
+
+            </span>
+
+        </a>
+
+        <nav>
+
+            <ul>
+
+                <li>
+
+                    <a href="#home">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#editor">
+
+                        Humanizer
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#features">
+
+                        Features
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#about">
+
+                        About
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#contact">
+
+                        Contact
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <div class="nav-buttons">
+
+            <button class="btn-outline">
+
+                Login
+
+            </button>
+
+            <button class="btn-primary">
+
+                Get Started
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ========================= -->
+<!-- Hero Section -->
+<!-- ========================= -->
+
+<section id="home"
+         class="hero">
+
+    <div class="container">
+
+        <span class="badge">
+
+            🔒 100% Offline • No API • Privacy First
+
+        </span>
+
+        <h1>
+
+            Transform
+            <span>
+
+                AI Generated Text
+
+            </span>
+
+            Into
+
+            <br>
+
+            Natural Human Writing
+
+        </h1>
+
+        <p>
+
+            Detect AI writing, improve grammar,
+            rewrite robotic content,
+            analyze readability,
+            and produce natural,
+            publication-quality writing —
+            all inside your browser.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#editor"
+               class="btn-primary">
+
+                Start Humanizing
+
+            </a>
+
+            <a href="#features"
+               class="btn-secondary">
+
+                Learn More
+
+            </a>
+
+        </div>
+
+        <!-- Statistics -->
+
+        <div class="hero-stats">
+
+            <div class="stat-card">
+
+                <h2>
+
+                    99%
+
+                </h2>
+
+                <p>
+
+                    Human Score
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>
+
+                    0 ms
+
+                </h2>
+
+                <p>
+
+                    Server Response
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>
+
+                    100%
+
+                </h2>
+
+                <p>
+
+                    Offline
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>
+
+                    Unlimited
+
+                </h2>
+
+                <p>
+
+                    Text Length
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Editor Section Starts -->
+<!-- Step 2B continues here -->
+<!-- ========================= -->
+
+<section id="editor"
+         class="editor-section">
+
+    <div class="container">
+      <!-- ========================= -->
+<!-- Editor Wrapper -->
+<!-- ========================= -->
+
+<div class="editor-wrapper">
+
+    <!-- ========================= -->
+    <!-- Left Panel -->
+    <!-- ========================= -->
+
+    <div class="editor-panel input-panel">
+
+        <div class="panel-header">
+
+            <div class="panel-title">
+
+                <span class="panel-icon">🤖</span>
+
+                <div>
+
+                    <h3>AI Generated Text</h3>
+
+                    <small>Paste AI-generated content here</small>
+
+                </div>
+
+            </div>
+
+            <div class="panel-status">
+
+                Ready
+
+            </div>
+
+        </div>
+
+        <!-- Toolbar -->
+
+        <div class="toolbar">
+
+            <button id="pasteBtn" class="toolbar-btn">
+
+                📋 Paste
+
+            </button>
+
+            <button id="clearBtn" class="toolbar-btn">
+
+                🗑 Clear
+
+            </button>
+
+            <button id="sampleBtn" class="toolbar-btn">
+
+                📄 Sample
+
+            </button>
+
+        </div>
+
+        <!-- Input Area -->
+
+        <textarea
+
+            id="inputText"
+
+            spellcheck="true"
+
+            placeholder="Paste your AI-generated content here..."></textarea>
+
+        <!-- Statistics -->
+
+        <div class="text-stats">
+
+            <div class="stat-item">
+
+                <span>Words</span>
+
+                <strong id="inputWords">0</strong>
+
+            </div>
+
+            <div class="stat-item">
+
+                <span>Characters</span>
+
+                <strong id="inputCharacters">0</strong>
+
+            </div>
+
+            <div class="stat-item">
+
+                <span>Sentences</span>
+
+                <strong id="inputSentences">0</strong>
+
+            </div>
+
+            <div class="stat-item">
+
+                <span>Paragraphs</span>
+
+                <strong id="inputParagraphs">0</strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- Center Controls -->
+    <!-- ========================= -->
+
+    <div class="editor-controls">
+
+        <!-- Humanize Mode -->
+
+        <div class="control-card">
+
+            <label for="humanizeMode">
+
+                Humanizer Mode
+
+            </label>
+
+            <select id="humanizeMode">
+
+                <option value="standard">
+
+                    Standard
+
+                </option>
+
+                <option value="creative">
+
+                    Creative
+
+                </option>
+
+                <option value="professional">
+
+                    Professional
+
+                </option>
+
+                <option value="academic">
+
+                    Academic
+
+                </option>
+
+                <option value="simple">
+
+                    Simple English
+
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- AI Detection -->
+
+        <div class="control-card">
+
+            <label>
+
+                AI Detection
+
+            </label>
+
+            <select id="aiDetection">
+
+                <option value="strict">
+
+                    Strict
+
+                </option>
+
+                <option value="balanced" selected>
+
+                    Balanced
+
+                </option>
+
+                <option value="light">
+
+                    Light
+
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- Humanize Button -->
+
+        <button
+
+            id="convertBtn"
+
+            class="humanize-btn">
+
+            ✨ Humanize Text
+
+        </button>
+
+        <!-- Progress -->
+
+        <div class="progress-card">
+
+            <span>
+
+                Human Score
+
+            </span>
+
+            <div class="score-circle">
+
+                <svg
+
+                    width="120"
+
+                    height="120"
+
+                    viewBox="0 0 120 120">
+
+                    <circle
+
+                        cx="60"
+
+                        cy="60"
+
+                        r="52"
+
+                        class="progress-bg"/>
+
+                    <circle
+
+                        id="scoreCircle"
+
+                        cx="60"
+
+                        cy="60"
+
+                        r="52"
+
+                        class="progress-fill"
+
+                        stroke-dasharray="326"
+
+                        stroke-dashoffset="326"/>
+
+                </svg>
+
+                <div class="score-text">
+
+                    <h2 id="humanScore">
+
+                        0%
+
+                    </h2>
+
+                    <small>
+
+                        Human
+
+                    </small>
+
+                </div>
+
+            </div>
+
+            <p id="scoreLabel">
+
+                Waiting...
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- Step 2B-2 starts here -->
+    <!-- ========================= -->
+<!-- ========================= -->
+<!-- Analysis Dashboard -->
+<!-- ========================= -->
+
+<section class="analysis-section">
+
+    <div class="analysis-grid">
+
+        <!-- Grammar -->
+
+        <div class="analysis-card">
+
+            <h3>
+
+                Grammar
+
+            </h3>
+
+            <h2 id="grammarIssues">
+
+                0
+
+            </h2>
+
+            <p>
+
+                Grammar Issues
+
+            </p>
+
+        </div>
+
+        <!-- AI -->
+
+        <div class="analysis-card">
+
+            <h3>
+
+                AI Detection
+
+            </h3>
+
+            <h2 id="aiScore">
+
+                0%
+
+            </h2>
+
+            <p>
+
+                AI Probability
+
+            </p>
+
+        </div>
+
+        <!-- Human -->
+
+        <div class="analysis-card">
+
+            <h3>
+
+                Human Score
+
+            </h3>
+
+            <h2 id="humanScoreLarge">
+
+                0%
+
+            </h2>
+
+            <p>
+
+                Human Quality
+
+            </p>
+
+        </div>
+
+        <!-- Readability -->
+
+        <div class="analysis-card">
+
+            <h3>
+
+                Readability
+
+            </h3>
+
+            <h2 id="readability">
+
+                0
+
+            </h2>
+
+            <p>
+
+                Readability Score
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="review-section">
+
+<h2>
+
+Sentence-by-Sentence Review
+
+</h2>
+
+<table id="reviewTable">
+
+<thead>
+
+<tr>
+
+<th>Line</th>
+
+<th>Original</th>
+
+<th>Suggested</th>
+
+<th>Reason</th>
+
+<th>Severity</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<!-- JavaScript inserts rows -->
+
+</tbody>
+
+</table>
+
+</section>
+<section class="summary-section">
+
+<div class="summary-grid">
+
+<div class="summary-card">
+
+<h3>
+
+Grammar Issues
+
+</h3>
+
+<p id="summaryGrammar">
+
+0
+
+</p>
+
+</div>
+
+<div class="summary-card">
+
+<h3>
+
+AI Artifacts
+
+</h3>
+
+<p id="summaryAI">
+
+0
+
+</p>
+
+</div>
+
+<div class="summary-card">
+
+<h3>
+
+Repeated Words
+
+</h3>
+
+<p id="summaryRepeat">
+
+0
+
+</p>
+
+</div>
+
+<div class="summary-card">
+
+<h3>
+
+Passive Voice
+
+</h3>
+
+<p id="summaryPassive">
+
+0
+
+</p>
+
+</div>
+
+<div class="summary-card">
+
+<h3>
+
+Formatting Issues
+
+</h3>
+
+<p id="summaryFormat">
+
+0
+
+</p>
+
+</div>
+
+<div class="summary-card">
+
+<h3>
+
+Professional Score
+
+</h3>
+
+<p id="professionalScore">
+
+100
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+</div>
+
+</section>
+
+<!-- Step 2C continues below -->
+<section class="editor-report">
+
+<h2>
+
+Professional Editor Report
+
+</h2>
+
+<div class="report-toolbar">
+
+<button id="expandAll">
+
+Expand All
+
+</button>
+
+<button id="collapseAll">
+
+Collapse All
+
+</button>
+
+<button id="exportReport">
+
+Export Report
+
+</button>
+
+</div>
+
+<div id="reportContainer">
+
+<!-- Generated using JavaScript -->
+
+</div>
+
+</section>
+<section class="artifact-section">
+
+<h2>
+
+Detected AI Artifacts
+
+</h2>
+
+<div id="artifactList">
+
+<div class="empty-state">
+
+No AI artifacts detected.
+
+</div>
+
+</div>
+
+</section>
+<section class="grammar-section">
+
+<h2>
+
+Grammar Issues
+
+</h2>
+
+<div id="grammarList">
+
+<div class="empty-state">
+
+No grammar mistakes found.
+
+</div>
+
+</div>
+
+</section>
+<section class="style-section">
+
+<h2>
+
+Style Suggestions
+
+</h2>
+
+<div id="styleList">
+
+<div class="empty-state">
+
+Everything looks natural.
+
+</div>
+
+</div>
+
+</section>
+<section class="style-section">
+
+<h2>
+
+Style Suggestions
+
+</h2>
+
+<div id="styleList">
+
+<div class="empty-state">
+
+Everything looks natural.
+
+</div>
+
+</div>
+
+</section>
+<section class="comparison-section">
+
+<h2>
+
+Sentence Comparison
+
+</h2>
+
+<table class="comparison-table">
+
+<thead>
+
+<tr>
+
+<th>
+
+Original
+
+</th>
+
+<th>
+
+Improved
+
+</th>
+
+<th>
+
+Reason
+
+</th>
+
+</tr>
+
+</thead>
+
+<tbody id="comparisonBody">
+
+</tbody>
+
+</table>
+
+</section>
+<section class="statistics-section">
+
+<h2>
+
+Writing Statistics
+
+</h2>
+
+<div class="statistics-grid">
+
+<div>
+
+<h4>
+
+Words
+
+</h4>
+
+<p id="statsWords">
+
+0
+
+</p>
+
+</div>
+
+<div>
+
+<h4>
+
+Characters
+
+</h4>
+
+<p id="statsCharacters">
+
+0
+
+</p>
+
+</div>
+
+<div>
+
+<h4>
+
+Sentences
+
+</h4>
+
+<p id="statsSentences">
+
+0
+
+</p>
+
+</div>
+
+<div>
+
+<h4>
+
+Paragraphs
+
+</h4>
+
+<p id="statsParagraphs">
+
+0
+
+</p>
+
+</div>
+
+<div>
+
+<h4>
+
+Passive Voice
+
+</h4>
+
+<p id="statsPassive">
+
+0
+
+</p>
+
+</div>
+
+<div>
+
+<h4>
+
+Repeated Words
+
+</h4>
+
+<p id="statsRepeated">
+
+0
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<section class="quality-section">
+
+<h2>
+
+Writing Quality
+
+</h2>
+
+<div class="quality-bars">
+
+<div class="quality-item">
+
+<label>
+
+Grammar
+
+</label>
+
+<progress id="grammarProgress"
+
+max="100"
+
+value="0">
+
+</progress>
+
+</div>
+
+<div class="quality-item">
+
+<label>
+
+Natural Flow
+
+</label>
+
+<progress id="flowProgress"
+
+max="100"
+
+value="0">
+
+</progress>
+
+</div>
+
+<div class="quality-item">
+
+<label>
+
+Vocabulary
+
+</label>
+
+<progress id="vocabularyProgress"
+
+max="100"
+
+value="0">
+
+</progress>
+
+</div>
+
+<div class="quality-item">
+
+<label>
+
+Readability
+
+</label>
+
+<progress id="readabilityProgress"
+
+max="100"
+
+value="0">
+
+</progress>
+
+</div>
+
+</div>
+
+</section>
+<!-- ====================================== -->
+<!-- FEATURES -->
+<!-- ====================================== -->
+
+<section id="features" class="features-section">
+
+<div class="container">
+
+<h2>
+
+Everything You Need
+
+</h2>
+
+<p>
+
+Professional tools for detecting, analyzing, and rewriting AI-generated content.
+
+</p>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<div class="feature-icon">🤖</div>
+
+<h3>AI Detection</h3>
+
+<p>Detect GPT, Claude, Gemini, and other AI writing patterns.</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">✍️</div>
+
+<h3>Grammar Checker</h3>
+
+<p>Identify grammar, punctuation, and sentence structure issues.</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">👤</div>
+
+<h3>Humanizer</h3>
+
+<p>Rewrite robotic text into natural, human-like writing.</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📊</div>
+
+<h3>Writing Analysis</h3>
+
+<p>Detailed readability, vocabulary, and style reports.</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">🔒</div>
+
+<h3>100% Offline</h3>
+
+<p>Your data never leaves your browser.</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">⚡</div>
+
+<h3>Fast Processing</h3>
+
+<p>Analyze thousands of words in seconds.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="faq-section">
+
+<div class="container">
+
+<h2>
+
+Frequently Asked Questions
+
+</h2>
+
+<div class="faq-item">
+
+<h3>
+
+Is my text uploaded?
+
+</h3>
+
+<p>
+
+No. Everything runs locally inside your browser.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>
+
+Can it detect AI writing?
+
+</h3>
+
+<p>
+
+Yes. It analyzes grammar, sentence structure, vocabulary, transitions, and AI writing patterns.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>
+
+Can it fix grammar?
+
+</h3>
+
+<p>
+
+Yes. It identifies grammar issues and suggests improvements.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+
+<h2>
+
+Humanizer AI
+
+</h2>
+
+<p>
+
+Professional AI Humanizer, Grammar Checker and AI Detector.
+
+</p>
+
+</div>
+
+<div>
+
+<h4>
+
+Product
+
+</h4>
+
+<ul>
+
+<li><a href="#">Humanizer</a></li>
+
+<li><a href="#">Grammar Checker</a></li>
+
+<li><a href="#">AI Detector</a></li>
+
+<li><a href="#">Readability</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h4>
+
+Resources
+
+</h4>
+
+<ul>
+
+<li><a href="#">Documentation</a></li>
+
+<li><a href="#">Support</a></li>
+
+<li><a href="#">Privacy</a></li>
+
+<li><a href="#">Terms</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h4>
+
+Contact
+
+</h4>
+
+<p>
+
+support@humanizer.ai
+
+</p>
+
+<p>
+
+Made with ❤️ using HTML, CSS and JavaScript
+
+</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© 2026 Humanizer AI. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+<div id="loadingOverlay" class="loading-overlay hidden">
+
+<div class="loading-box">
+
+<div class="loader"></div>
+
+<h3>
+
+Humanizing...
+
+</h3>
+
+<p>
+
+Please wait while we improve your writing.
+
+</p>
+
+</div>
+
+</div>
+<div id="toast"
+
+class="toast">
+
+Ready
+
+</div>
+<button
+
+id="scrollTop"
+
+class="scroll-top">
+
+↑
+
+</button>
+<script src="js/config.js"></script>
+
+<script src="js/utils.js"></script>
+
+<script src="js/analyzer.js"></script>
+
+<script src="js/patterns.js"></script>
+
+<script src="js/templates.js"></script>
+
+<script src="js/dictionary.js"></script>
+
+<script src="js/grammar.js"></script>
+
+<script src="js/variation.js"></script>
+
+<script src="js/rewriter.js"></script>
+
+<script src="js/score.js"></script>
+
+<script src="js/export.js"></script>
+
+<script src="js/app.js"></script>
+</body>
+
+</html>
